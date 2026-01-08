@@ -1,0 +1,10 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual env
+pathway_env/
+
+# Secrets
+.env
+*.key
